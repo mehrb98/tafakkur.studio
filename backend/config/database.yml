@@ -1,0 +1,22 @@
+# frozen_string_literal: true
+
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  host: <%= ENV.fetch("DB_HOST", "localhost") %>
+  port: <%= ENV.fetch("DB_PORT", "5432") %>
+  username: <%= ENV.fetch("DB_USERNAME", "studio") %>
+  password: <%= ENV.fetch("DB_PASSWORD", "studio_dev_password") %>
+
+development:
+  <<: *default
+  database: studio_development
+
+test:
+  <<: *default
+  database: studio_test
+
+production:
+  <<: *default
+  url: <%= ENV["DATABASE_URL"] %>

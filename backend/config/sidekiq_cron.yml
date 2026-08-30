@@ -1,0 +1,5 @@
+storage_lifecycle:
+  cron: "0 3 * * *"
+  class: "StorageLifecycleJob"
+  queue: low
+  description: "Run storage lifecycle analysis and optional auto-apply cleanup daily at 3am"

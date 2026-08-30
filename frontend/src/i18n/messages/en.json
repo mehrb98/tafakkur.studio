@@ -1,0 +1,5 @@
+{
+  "app": { "name": "Tafakkur Studio" },
+  "storage": { "title": "Storage" },
+  "auth": { "signIn": "Sign in", "signOut": "Sign out" }
+}
